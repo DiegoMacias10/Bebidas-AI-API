@@ -43,3 +43,6 @@ Integra dos APIs:
   1. Usuario ingresa ingredientes y tipo de bebida.
   2. Se consulta la API de bebidas para obtener recetas coincidentes.
   3. Al seleccionar una bebida, se consulta la API de IA para generar una descripción o recomendación especial.
+
+- Enlace de proyecto subido a Netlify:
+https://bebidas-api-ai-diego-macias.netlify.app/
